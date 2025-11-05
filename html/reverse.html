@@ -1,0 +1,19 @@
+<html>
+<head>
+	<script>
+		{
+			var n=parseInt(window.prompt("Enter a Value"));
+			var r,rev=0;
+			while(n>0)
+			{
+			r=n%10;
+			rev=rev*10+r;
+			n=n/10;
+			}
+			document.write(rev);
+		}
+	</script>
+</head>
+<body onload="rev();"
+</body>
+</html>

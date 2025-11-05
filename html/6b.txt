@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Output Methods</title>
+</head>
+<body>
+  <h2>HTML Output</h2>
+  <p>This is static HTML output.</p>
+
+  <h2>JavaScript Output</h2>
+  <p id="jsOutput"></p>
+  <script>
+    // Using innerHTML
+    document.getElementById("jsOutput").innerHTML = "This is dynamic output using JavaScript.";
+
+    // Using alert
+    alert("This is an alert box!");
+
+    // Using console.log
+    console.log("This is output in the browser console.");
+  </script>
+</body>
+</html>
